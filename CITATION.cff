@@ -5,9 +5,8 @@ type: software
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/ammarladjailia/seed-aware-dermoscopy-augmentation"
-# Add after the first GitHub release is archived by Zenodo:
-# doi: 10.5281/zenodo.CODE_ID
-# date-released: 2026-MM-DD
+doi: 10.5281/zenodo.25132928
+date-released: 2026-12-12
 authors:
   - family-names: Ladjailia
     given-names: Ammar

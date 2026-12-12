@@ -8,8 +8,8 @@
 Laboratory of Computer Science and Mathematics (LiM), University of Souk Ahras, Algeria
 
 [![Paper](https://img.shields.io/badge/Paper-Computers%20in%20Biology%20and%20Medicine-1f6feb)](#citation)
-[![Code DOI](https://img.shields.io/badge/Code%20DOI-10.5281%2Fzenodo.CODE__ID-0a7bbb)](https://doi.org/10.5281/zenodo.CODE_ID)
-[![Data DOI](https://img.shields.io/badge/Data%20DOI-10.5281%2Fzenodo.25129807-0a7bbb)](https://doi.org/10.5281/zenodo.25129807)
+[![Code DOI](https://img.shields.io/badge/Code%20DOI-10.5281%2Fzenodo.25132928-0a7bbb)](https://doi.org/10.5281/zenodo.25132928)
+[![Data DOI](https://img.shields.io/badge/Data%20DOI-10.5281%2Fzenodo.25129806-0a7bbb)](https://doi.org/10.5281/zenodo.25129806)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![PyTorch 2.10](https://img.shields.io/badge/PyTorch-2.10-EE4C2C?logo=pytorch&logoColor=white)](requirements.txt)
@@ -86,7 +86,7 @@ This repository already contains the study's fixed assignments:
 | `output/isic_near_duplicates_audit.csv` | All 1,311 hash-candidate pairs with pHash/dHash distances, MAE and correlation |
 
 Cached test predictions, all statistical outputs and the results tables are archived on Zenodo
-([10.5281/zenodo.25129807](https://doi.org/10.5281/zenodo.25129807)). Unzipping the three archives at the
+([10.5281/zenodo.25129806](https://doi.org/10.5281/zenodo.25129806)). Unzipping the three archives at the
 root of this repository restores `results/`, `results_v2/` and the per-run predictions, so every
 analysis below can be rerun **without retraining**.
 
@@ -202,7 +202,7 @@ If you use this code, please cite the article and the software:
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.CODE_ID}
+  doi       = {10.5281/zenodo.25132928}
 }
 ```
 
