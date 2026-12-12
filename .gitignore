@@ -1,0 +1,28 @@
+# Data and caches (images are not redistributed; see data/README.md)
+data/raw/
+data/cache/
+
+# Training outputs and archives restored from Zenodo
+runs/
+runs_v2/
+results/
+results_v2/
+figures_v2/
+logs/
+output/run_log.csv
+output/rebuilt/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# OS
+.DS_Store

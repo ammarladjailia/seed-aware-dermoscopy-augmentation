@@ -1,0 +1,16 @@
+{
+  "title": "Code for: Does occlusion-avoiding lesion guidance improve dermoscopic classification? A seed-aware controlled evaluation",
+  "upload_type": "software",
+  "description": "<p>Code for a seed-aware controlled evaluation of occlusion and mixing augmentation for dermoscopic classification: 12 augmentation policies (including a segmentation-guided Cutout/CutMix and its mask-free controls) on ResNet-50, EfficientNet-B0 and DeiT-Small with five seeds, lesion-grouped HAM10000 splits, near-duplicate-filtered ISIC 2019 external testing, a two-level seed &times; lesion bootstrap, calibration and label-shift diagnostics, and shortcut and attribution audits.</p><p>Cached predictions and statistical outputs are archived separately (Zenodo data record).</p>",
+  "creators": [
+    {"name": "Ladjailia, Ammar", "affiliation": "Laboratory of Computer Science and Mathematics (LiM), University of Souk Ahras, Algeria"},
+    {"name": "Bouzid, Aida", "affiliation": "Laboratory of Computer Science and Mathematics (LiM), University of Souk Ahras, Algeria"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["dermoscopy", "skin lesion classification", "data augmentation", "calibration", "domain shift", "shortcut learning", "bootstrap", "reproducibility"],
+  "related_identifiers": [
+    {"identifier": "10.7910/DVN/DBW86T", "relation": "references", "scheme": "doi", "resource_type": "dataset"},
+    {"identifier": "10.1038/sdata.2018.161", "relation": "references", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}
