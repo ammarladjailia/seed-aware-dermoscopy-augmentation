@@ -1,0 +1,60 @@
+# Dataset and preprocessing configuration
+ham10000:
+  metadata_csv: data/raw/HAM10000_metadata.csv
+  image_dirs:
+    - data/raw/HAM10000_images_part_1
+    - data/raw/HAM10000_images_part_2
+  mask_dir: data/raw/HAM10000_segmentations/HAM10000_segmentations_lesion_tschandl
+  mask_suffix: _segmentation.png
+  classes:
+    - akiec
+    - bcc
+    - bkl
+    - df
+    - mel
+    - nv
+    - vasc
+  min_mask_area_ratio: 0.01  # Masks < 1% of image area excluded from alignment metrics
+
+isic2019:
+  groundtruth_csv: data/raw/isic2019/ISIC_2019_Training_GroundTruth.csv
+  metadata_csv: data/raw/isic2019/ISIC_2019_Training_Metadata.csv
+  image_dir: data/raw/isic2019/ISIC_2019_Training_Input
+  class_mapping:
+    AK: akiec
+    BCC: bcc
+    BKL: bkl
+    DF: df
+    MEL: mel
+    NV: nv
+    VASC: vasc
+  excluded_classes:
+    - SCC
+    - UNK
+
+split:
+  csv_path: data/splits/split_v1.csv
+  seed: 0
+  n_folds: 10
+  train_folds: [0, 1, 2, 3, 4, 5, 6]
+  val_folds: [7]
+  test_folds: [8, 9]
+  target_ratios:
+    train: 0.70
+    val: 0.10
+    test: 0.20
+  ratio_tolerance: 0.05
+
+preprocessing:
+  image_size: 224
+  interpolation: bicubic
+  mask_interpolation: nearest
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  cache_dir: data/cache
+  use_cache: true
+
+debug:
+  max_samples: 200
+  epochs: 2
+  seeds: [0]

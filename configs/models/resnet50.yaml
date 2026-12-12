@@ -1,0 +1,7 @@
+name: resnet50
+timm_name: resnet50
+pretrained: true
+num_classes: 7
+arch_family: cnn
+lr_group: cnn
+target_layer: layer4[-1]

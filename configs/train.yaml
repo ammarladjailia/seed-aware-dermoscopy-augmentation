@@ -1,0 +1,39 @@
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+epochs: 50
+batch_size: 64
+num_workers: 8
+pin_memory: true
+amp:
+  enabled: true
+  dtype: bf16
+reproducibility:
+  deterministic: true
+  cudnn_benchmark: false
+optimizer:
+  name: adamw
+  lr: 0.0001
+  vit_lr: 5.0e-05
+  weight_decay: 0.01
+scheduler:
+  name: cosine
+  warmup_epochs: 3
+  min_lr: 1.0e-06
+early_stopping:
+  metric: macro_f1
+  mode: max
+  patience: 10
+imbalance:
+  strategy: weighted_sampler
+eval:
+  ece_bins: 15
+  mel_class: mel
+paths:
+  runs_dir: runs
+  results_dir: results
+  figures_dir: figures
+  logs_dir: logs

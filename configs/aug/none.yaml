@@ -1,0 +1,9 @@
+name: none
+base: none
+cutout:
+  enabled: false
+mixup:
+  enabled: false
+cutmix:
+  enabled: false
+p_mix: 0.0

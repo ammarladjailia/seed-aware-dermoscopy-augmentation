@@ -1,0 +1,40 @@
+# Explainability evaluation configuration
+seed: 0
+subset_size: 500  # Stratified test subset size (0 = full test set)
+batch_size: 32
+targets:
+  - predicted
+  - true
+
+methods:
+  cnn:
+    - gradcampp
+    - scorecam
+  vit:
+    - rollout
+    - gradcam
+
+alignment:
+  iou_threshold: 0.5
+  pointing_margin_px: 3
+
+fidelity:
+  steps: 50
+  fill_mode: blur  # 'blur' or 'mean'
+  blur_ksize: 21
+  blur_sigma: 10.0
+
+shortcuts:
+  modes:
+    - lesion_masked
+    - background_only
+  inpaint_radius: 5
+
+robustness:
+  noise_sigma: 0.01
+  shift_px: 8
+
+sanity_checks:
+  enabled: true
+  num_samples: 50
+  fractions: [0.0, 0.25, 0.5, 0.75, 1.0]

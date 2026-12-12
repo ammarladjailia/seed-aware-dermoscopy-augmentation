@@ -1,0 +1,27 @@
+name: cutout
+base: classic
+classic:
+  hflip_p: 0.5
+  vflip_p: 0.5
+  rotate_limit: 180
+  rotate_p: 0.5
+  color_jitter:
+    brightness: 0.15
+    contrast: 0.15
+    saturation: 0.15
+    hue: 0.05
+    p: 0.5
+  rrc_scale: [0.7, 1.0]
+  rrc_p: 0.5
+cutout:
+  enabled: true
+  p: 0.5
+  scale_min: 0.1
+  scale_max: 0.4
+  fill_value: 0.0
+  guided: false
+mixup:
+  enabled: false
+cutmix:
+  enabled: false
+p_mix: 0.0

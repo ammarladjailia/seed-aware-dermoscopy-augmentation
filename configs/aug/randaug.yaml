@@ -1,0 +1,12 @@
+name: randaug
+base: randaug
+randaug:
+  num_ops: 2
+  magnitude: 9
+cutout:
+  enabled: false
+mixup:
+  enabled: false
+cutmix:
+  enabled: false
+p_mix: 0.0
