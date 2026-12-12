@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and the software as below."
+title: "Code for: Does occlusion-avoiding lesion guidance improve dermoscopic classification? A seed-aware controlled evaluation"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ammarladjailia/seed-aware-dermoscopy-augmentation"
+# Add after the first GitHub release is archived by Zenodo:
+# doi: 10.5281/zenodo.CODE_ID
+# date-released: 2026-MM-DD
+authors:
+  - family-names: Ladjailia
+    given-names: Ammar
+    affiliation: "Laboratory of Computer Science and Mathematics (LiM), University of Souk Ahras, Algeria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Bouzid
+    given-names: Aida
+    affiliation: "Laboratory of Computer Science and Mathematics (LiM), University of Souk Ahras, Algeria"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - dermoscopy
+  - skin lesion classification
+  - data augmentation
+  - calibration
+  - domain shift
+  - shortcut learning
+preferred-citation:
+  type: article
+  title: "Does occlusion-avoiding lesion guidance improve dermoscopic classification? A seed-aware controlled evaluation"
+  authors:
+    - family-names: Ladjailia
+      given-names: Ammar
+    - family-names: Bouzid
+      given-names: Aida
+  journal: "Computers in Biology and Medicine"
+  year: 2026
+  # doi: 10.1016/j.compbiomed.2026.XXXXXX
