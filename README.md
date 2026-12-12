@@ -202,7 +202,7 @@ If you use this code, please cite the article and the software:
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.25132928}
+  doi       = {10.5281/zenodo.25132928} 
 }
 ```
 
